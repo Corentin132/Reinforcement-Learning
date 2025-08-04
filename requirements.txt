@@ -1,0 +1,6 @@
+tqdm
+gymnasium
+gymnasium[toy-text]
+gymnasium[classic-control]
+tensorflow[and-cuda]
+matplotlib

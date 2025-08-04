@@ -1,0 +1,66 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    },
+    {
+      "name": "Gymnasium Environment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/main.py",
+      "console": "integratedTerminal",
+      "args": ["${input:pickEnv}"],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    },
+    {
+      "name": "Frozen Lake",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/frozen_lake/main.py",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    },
+    {
+      "name": "Cart Pole",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/cartpole/main.py",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    },
+    {
+      "name": "Pendulum",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/pendulum/main.py",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    },
+    {
+      "name": "Taxi",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/taxi/main.py",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "pickEnv",
+      "type": "pickString",
+      "options": ["frozen_lake", "cartpole", "pendulum", "taxi"],
+      "default": "frozen_lake",
+      "description": "Pick the environment to run"
+    }
+  ]
+}
